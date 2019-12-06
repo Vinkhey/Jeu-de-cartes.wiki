@@ -6,9 +6,17 @@ Le projet sera divisé en plusieurs sprint ayant des objectifs et des durées d�
 ## Politique de nomenclature des éléments C Sharp
 Dans le cadre de notre projet C Sharp nous avons établi une politique de nomenclature précise pour le bon déroulement du projet.
 Cela nous évitera tout problème pour la connexion entre tous les éléments de l’application.
+
 ## Nomenclature:
 * Bouton = Btn
 * Label = Lbl
 * LinkLabel = Llbl
 * TextBox = TxtBox
 * CheckBox = ChkBox
+
+## Vision du projet
+
+* Semaine 1 => sprint 1 => attribution des projets, des partenaires et des rôles. Création du repository 
+* Semaine 2 => sprint 1 => Début du code, création du projet (formulaires, classes, etc...), Connexion à la base de donnée et inscription.
+* Semaine 3 => Fin du sprint 1 => Login/register tests d'acceptions passés, préférences utilisateurs(JSON), protection des données terminés et fonctionnels comme demandé dans icescrum.
+* Semaine 4 => sprint 2 => 
