@@ -34,8 +34,7 @@ Cela nous évitera tout problème pour la connexion entre tous les éléments de
 ## Retrospective
 ### Point positif
 * Bonne entente dans l'équipe
-* Tâche bien réparties
-* 
+* Tâches bien réparties
 ### Point négatif
 * Mauvaise gestion du temps
 * Le stress de fin de sprint à pris le dessus
