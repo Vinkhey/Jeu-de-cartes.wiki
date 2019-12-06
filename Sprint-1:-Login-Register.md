@@ -23,5 +23,12 @@ Cela nous évitera tout problème pour la connexion entre tous les éléments de
 
 ## Fonctionnalités
 ### Register
-
+* Possibilité de créer un compte
+* Vérification de la validité de l'email et du mot de passe
+* Possibilité de passé sur la page Login si le compte est déjà existant 
 ### Login
+* Possibilité de se connecter
+* Vérification de la validité de l'email et du mot de passe
+* Possibilité de passé sur la page Register si le compte n'est pas existant
+* Une fois connecté l'utilisateur est renvoyé sur la page Application
+
