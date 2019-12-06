@@ -31,3 +31,12 @@ Cela nous évitera tout problème pour la connexion entre tous les éléments de
 * Possibilité de passer sur la page Register si le compte n'est pas existant
 * Une fois connecté l'utilisateur est renvoyé sur la page Application
 
+## Retrospective
+### Point positif
+* Bonne entente dans l'équipe
+* Tâche bien réparties
+* 
+### Point négatif
+* Mauvaise gestion du temps
+* Le stress de fin de sprint à pris le dessus
+* Problème avec GitHub, du code à été perdu 
